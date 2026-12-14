@@ -1,0 +1,80 @@
+#celestial-map {
+  width: 100%;
+  min-width: 0;
+  margin: 0 auto 1.5rem;
+  background: #000;
+  overflow: hidden;
+}
+
+#celestial-form,
+#celestial-date {
+  display: none !important;
+}
+
+.target-categories {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 0.75rem;
+  margin-top: 0.5rem;
+}
+
+.target-tile {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  margin: 0;
+  padding: 0.75rem 0.5rem;
+}
+
+.target-tile img {
+  width: 48px;
+  height: 48px;
+  margin-bottom: 0.5rem;
+}
+
+.target-results [hidden] {
+  display: none !important;
+}
+
+.target-results .p-button--base {
+  display: block;
+  width: 100%;
+  margin: 0 0 0.4rem;
+}
+
+.target-list {
+  margin-top: 0.5rem;
+}
+
+.target-list li {
+  padding: 0;
+  border: 0;
+}
+
+.target-list button {
+  display: block;
+  width: 100%;
+  margin: 0 0 0.4rem;
+  text-align: left;
+}
+
+.target-list button[aria-pressed="true"] {
+  background-color: #e95420;
+  border-color: #e95420;
+  color: #fff;
+}
+
+.target-list button[aria-pressed="true"]:hover {
+  background-color: #c7410f;
+  border-color: #c7410f;
+}
+
+.target-list .target-meta {
+  display: block;
+  font-size: 0.875rem;
+  opacity: 0.75;
+}
+
+#json-output {
+  white-space: pre;
+}

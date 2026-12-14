@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Ubuntu Stargazing</title>
+  <link rel="stylesheet" href="https://assets.ubuntu.com/v1/vanilla-framework-version-4.34.0.min.css">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/ofrohn/d3-celestial@master/celestial.css">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <div class="l-application" role="presentation">
+
+    <div class="l-navigation-bar">
+      <div class="p-panel is-dark">
+        <div class="p-panel__header">
+          <span class="p-panel__title u-no-margin--bottom">Ubuntu Stargazing</span>
+          <div class="p-panel__controls">
+            <button type="button" class="p-button--base is-dark u-no-margin--bottom js-menu-toggle">Menu</button>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <header class="l-navigation is-collapsed">
+      <div class="l-navigation__drawer">
+        <div class="p-panel is-dark">
+          <div class="p-panel__header is-sticky">
+            <span class="p-panel__title u-no-margin--bottom">Ubuntu Stargazing</span>
+            <div class="p-panel__controls u-hide--large">
+              <button type="button" class="p-button--base is-dark has-icon u-no-margin js-menu-close" aria-label="Close menu">
+                <i class="is-light p-icon--close"></i>
+              </button>
+            </div>
+          </div>
+          <div class="p-panel__content">
+            <nav aria-label="Main">
+              <ul class="p-side-navigation__list">
+                <li class="p-side-navigation__item">
+                  <a class="p-side-navigation__link" href="#sky-map" aria-current="page">
+                    <span class="p-side-navigation__label">Sky map</span>
+                  </a>
+                </li>
+                <li class="p-side-navigation__item">
+                  <a class="p-side-navigation__link" href="#observation-request">
+                    <span class="p-side-navigation__label">Observation request</span>
+                  </a>
+                </li>
+              </ul>
+            </nav>
+          </div>
+        </div>
+      </div>
+    </header>
+
+    <main class="l-main">
+      <div class="p-panel">
+        <div class="p-panel__header">
+          <h4 class="p-panel__title" id="sky-map">Sky map</h4>
+          <div class="p-panel__controls">
+            <button type="button" class="p-button--base u-no-margin--bottom js-aside-open">Deep sky targets</button>
+          </div>
+        </div>
+        <div class="p-panel__content">
+          <div class="row">
+            <div class="col-6 col-medium-3">
+              <label for="site-select">Telescope site</label>
+              <select id="site-select"></select>
+            </div>
+            <div class="col-6 col-medium-3">
+              <label for="obs-time">Observation time (UTC)</label>
+              <input type="datetime-local" id="obs-time">
+            </div>
+          </div>
+
+          <div id="celestial-map"></div>
+
+        </div>
+      </div>
+    </main>
+
+    <aside class="l-aside is-pinned is-narrow" id="target-aside">
+      <div class="p-panel">
+        <div class="p-panel__header">
+          <h4 class="p-panel__title">Deep sky targets</h4>
+          <div class="p-panel__controls">
+            <button type="button" class="p-button--base has-icon u-no-margin--bottom js-aside-close" aria-label="Close targets">
+              <i class="p-icon--close"></i>
+            </button>
+          </div>
+        </div>
+        <div class="p-panel__content">
+          <div id="target-categories" class="target-categories"></div>
+          <div id="target-results" class="target-results" hidden>
+            <h4 class="p-heading--5" id="target-heading"></h4>
+            <p class="p-text--small">Click a target to highlight it on the sky map.</p>
+            <ul class="p-list target-list" id="target-list"></ul>
+            <button type="button" class="p-button js-target-different">Different targets</button>
+            <button type="button" class="p-button js-target-shuffle">Shuffle targets</button>
+            <button type="button" class="p-button js-target-more" id="target-more">Load more targets</button>
+          </div>
+          <p id="observation-request">
+            <h3 class="p-heading--4">Observation request</h3>
+            <button type="button" id="generate-json" class="p-button--positive">Create JSON summary</button>
+            <p id="json-status" class="p-text--small"></p>
+            <pre><code id="json-output">Select a target and press “Create JSON summary”.</code></pre>
+          </p>
+        </div>
+      </div>
+    </aside>
+
+    <aside class="l-status">
+      <div class="p-panel">
+        <div class="p-panel__content">
+          <p id="site-details" class="p-text--small u-no-margin--bottom"></p>
+          <p id="sky-info" class="p-text--small u-no-margin--bottom"></p>
+        </div>
+      </div>
+    </aside>
+
+  </div>
+
+  <script src="https://cdn.jsdelivr.net/gh/ofrohn/d3-celestial@master/lib/d3.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/gh/ofrohn/d3-celestial@master/celestial.min.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>

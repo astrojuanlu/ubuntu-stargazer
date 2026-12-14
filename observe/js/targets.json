@@ -1,0 +1,3131 @@
+[
+  {
+    "id": "47 tuc",
+    "name": "47 tuc",
+    "type": "Star cluster",
+    "ra": 6.03209,
+    "dec": -72.08545
+  },
+  {
+    "id": "Abell 1060",
+    "name": "Abell 1060",
+    "type": "Galaxy",
+    "ra": 159.15,
+    "dec": -27.52
+  },
+  {
+    "id": "Abell 1656",
+    "name": "Abell 1656",
+    "type": "Galaxy",
+    "ra": 194.95,
+    "dec": 27.98578
+  },
+  {
+    "id": "Abell 2151",
+    "name": "Abell 2151",
+    "type": "Galaxy",
+    "ra": 241.35,
+    "dec": 17.75676
+  },
+  {
+    "id": "Abell 2218",
+    "name": "Abell 2218",
+    "type": "Galaxy",
+    "ra": 248.98,
+    "dec": 66.22
+  },
+  {
+    "id": "Abell 2255",
+    "name": "Abell 2255",
+    "type": "Galaxy",
+    "ra": 258.21,
+    "dec": 64.05
+  },
+  {
+    "id": "Abell 2366",
+    "name": "Abell 2366",
+    "type": "Galaxy",
+    "ra": 325.71,
+    "dec": -6.85
+  },
+  {
+    "id": "Abell 3526",
+    "name": "Abell 3526",
+    "type": "Galaxy",
+    "ra": 192.22,
+    "dec": -41.31
+  },
+  {
+    "id": "Abell 412",
+    "name": "Abell 412",
+    "type": "Galaxy",
+    "ra": 46.57,
+    "dec": -0.14
+  },
+  {
+    "id": "Abell 426",
+    "name": "Abell 426",
+    "type": "Galaxy",
+    "ra": 49.95,
+    "dec": 41.51
+  },
+  {
+    "id": "Abell 569",
+    "name": "Abell 569",
+    "type": "Galaxy",
+    "ra": 107.29,
+    "dec": 48.62
+  },
+  {
+    "id": "Abell 744",
+    "name": "Abell 744",
+    "type": "Galaxy",
+    "ra": 136.83,
+    "dec": 16.66
+  },
+  {
+    "id": "Abell84",
+    "name": "Abell84",
+    "type": "Nebula",
+    "ra": 10.4583,
+    "dec": 21.4067
+  },
+  {
+    "id": "Antlia Cluster",
+    "name": "Antlia Cluster",
+    "type": "Galaxy",
+    "ra": 157.42,
+    "dec": -35.33
+  },
+  {
+    "id": "Arp 293",
+    "name": "Arp 293",
+    "type": "Galaxy",
+    "ra": 254.62,
+    "dec": 58.95
+  },
+  {
+    "id": "Barnard168",
+    "name": "Barnard168",
+    "type": "Nebula",
+    "ra": 328.325,
+    "dec": 47.267
+  },
+  {
+    "id": "Berkeley73",
+    "name": "Berkeley73",
+    "type": "Star cluster",
+    "ra": 95.525,
+    "dec": -6.3167
+  },
+  {
+    "id": "CassiopeiaA",
+    "name": "CassiopeiaA",
+    "type": "Nebula",
+    "ra": 350.8664208,
+    "dec": 58.8117806
+  },
+  {
+    "id": "Collinder 261",
+    "name": "Collinder 261",
+    "type": "Star cluster",
+    "ra": 189.54,
+    "dec": -68.37
+  },
+  {
+    "id": "Czernik12",
+    "name": "Czernik12",
+    "type": "Star cluster",
+    "ra": 39.8,
+    "dec": 54.933
+  },
+  {
+    "id": "Czernik27",
+    "name": "Czernik27",
+    "type": "Star cluster",
+    "ra": 105.8,
+    "dec": 6.417
+  },
+  {
+    "id": "Czernik44",
+    "name": "Czernik44",
+    "type": "Star cluster",
+    "ra": 353.4208,
+    "dec": 61.96
+  },
+  {
+    "id": "Czernik6",
+    "name": "Czernik6",
+    "type": "Star cluster",
+    "ra": 30.5,
+    "dec": 62.867
+  },
+  {
+    "id": "Draco Dwarf Galaxy?",
+    "name": "Draco Dwarf Galaxy?",
+    "type": "Galaxy",
+    "ra": 260.06,
+    "dec": 57.92
+  },
+  {
+    "id": "ESO 378-1",
+    "name": "ESO 378-1",
+    "type": "Nebula",
+    "ra": 171.68,
+    "dec": -34.37
+  },
+  {
+    "id": "ESO518-03",
+    "name": "ESO518-03",
+    "type": "Star cluster",
+    "ra": 251.7681083,
+    "dec": -25.8122194
+  },
+  {
+    "id": "ESO587-04",
+    "name": "ESO587-04",
+    "type": "Star cluster",
+    "ra": 256.0958,
+    "dec": -19.455
+  },
+  {
+    "id": "Fornax Cluster",
+    "name": "Fornax Cluster",
+    "type": "Galaxy",
+    "ra": 54.63,
+    "dec": -35.46
+  },
+  {
+    "id": "HCG16",
+    "name": "HCG16",
+    "type": "Galaxy",
+    "ra": 32.382125,
+    "dec": -10.1499167
+  },
+  {
+    "id": "HCG21",
+    "name": "HCG21",
+    "type": "Galaxy",
+    "ra": 41.3204208,
+    "dec": -17.6263889
+  },
+  {
+    "id": "HCG22",
+    "name": "HCG22",
+    "type": "Galaxy",
+    "ra": 45.8792,
+    "dec": -15.675
+  },
+  {
+    "id": "HCG23",
+    "name": "HCG23",
+    "type": "Galaxy",
+    "ra": 46.775,
+    "dec": -9.585
+  },
+  {
+    "id": "HCG30",
+    "name": "HCG30",
+    "type": "Galaxy",
+    "ra": 69.125,
+    "dec": -2.817
+  },
+  {
+    "id": "HCG37",
+    "name": "HCG37",
+    "type": "Galaxy",
+    "ra": 138.3983292,
+    "dec": 30.0141694
+  },
+  {
+    "id": "HCG4",
+    "name": "HCG4",
+    "type": "Galaxy",
+    "ra": 8.56375,
+    "dec": -21.4477806
+  },
+  {
+    "id": "HCG88",
+    "name": "HCG88",
+    "type": "Galaxy",
+    "ra": 313.1,
+    "dec": -5.75
+  },
+  {
+    "id": "HCG9",
+    "name": "HCG9",
+    "type": "Galaxy",
+    "ra": 13.575,
+    "dec": -23.55
+  },
+  {
+    "id": "HCG90",
+    "name": "HCG90",
+    "type": "Galaxy",
+    "ra": 330.52625,
+    "dec": -31.93
+  },
+  {
+    "id": "HCG91",
+    "name": "HCG91",
+    "type": "Galaxy",
+    "ra": 332.2533292,
+    "dec": -27.7933306
+  },
+  {
+    "id": "HCG92",
+    "name": "HCG92",
+    "type": "Galaxy",
+    "ra": 338.9895792,
+    "dec": 33.96
+  },
+  {
+    "id": "HCG93",
+    "name": "HCG93",
+    "type": "Galaxy",
+    "ra": 348.8,
+    "dec": 18.9917
+  },
+  {
+    "id": "HCG97",
+    "name": "HCG97",
+    "type": "Galaxy",
+    "ra": 356.85,
+    "dec": -2.3188889
+  },
+  {
+    "id": "IC 10",
+    "name": "IC 10",
+    "type": "Galaxy",
+    "ra": 5.1,
+    "dec": 59.29
+  },
+  {
+    "id": "IC 1284",
+    "name": "IC 1284",
+    "type": "Nebula",
+    "ra": 274.43,
+    "dec": -19.67
+  },
+  {
+    "id": "IC 1396A",
+    "name": "IC 1396A",
+    "type": "Nebula",
+    "ra": 324.0,
+    "dec": 57.4
+  },
+  {
+    "id": "IC 1459",
+    "name": "IC 1459",
+    "type": "Galaxy",
+    "ra": 344.29,
+    "dec": -36.46
+  },
+  {
+    "id": "IC 1613",
+    "name": "IC 1613",
+    "type": "Galaxy",
+    "ra": 16.23,
+    "dec": 2.13
+  },
+  {
+    "id": "IC 1727",
+    "name": "IC 1727",
+    "type": "Galaxy",
+    "ra": 26.87,
+    "dec": 27.33
+  },
+  {
+    "id": "IC 1848",
+    "name": "IC 1848",
+    "type": "Star cluster",
+    "ra": 42.78,
+    "dec": 60.41
+  },
+  {
+    "id": "IC 2220",
+    "name": "IC 2220",
+    "type": "Nebula",
+    "ra": 119.21,
+    "dec": -59.13
+  },
+  {
+    "id": "IC 3583",
+    "name": "IC 3583",
+    "type": "Galaxy",
+    "ra": 189.18,
+    "dec": 13.25914722
+  },
+  {
+    "id": "IC 444",
+    "name": "IC 444",
+    "type": "Nebula",
+    "ra": 94.69,
+    "dec": 23.32
+  },
+  {
+    "id": "IC 4601",
+    "name": "IC 4601",
+    "type": "Nebula",
+    "ra": 245.11,
+    "dec": -20.16
+  },
+  {
+    "id": "IC 4710",
+    "name": "IC 4710",
+    "type": "Galaxy",
+    "ra": 277.16,
+    "dec": -66.98
+  },
+  {
+    "id": "IC 5076",
+    "name": "IC 5076",
+    "type": "Nebula",
+    "ra": 314.0,
+    "dec": 47.4
+  },
+  {
+    "id": "IC 5146",
+    "name": "IC 5146",
+    "type": "Star cluster",
+    "ra": 328.35,
+    "dec": 47.27
+  },
+  {
+    "id": "IC 5148",
+    "name": "IC 5148",
+    "type": "Nebula",
+    "ra": 329.9,
+    "dec": -39.39
+  },
+  {
+    "id": "IC 5332",
+    "name": "IC 5332",
+    "type": "Galaxy",
+    "ra": 353.61,
+    "dec": -36.1
+  },
+  {
+    "id": "IC1287",
+    "name": "IC1287",
+    "type": "Nebula",
+    "ra": 278.0,
+    "dec": -10.8
+  },
+  {
+    "id": "IC1318",
+    "name": "IC1318",
+    "type": "Nebula",
+    "ra": 304.2,
+    "dec": 41.9567
+  },
+  {
+    "id": "IC1396",
+    "name": "IC1396",
+    "type": "Star cluster",
+    "ra": 324.53625,
+    "dec": 57.4466694
+  },
+  {
+    "id": "IC1459",
+    "name": "IC1459",
+    "type": "Galaxy",
+    "ra": 344.2942,
+    "dec": -36.4622222
+  },
+  {
+    "id": "IC1795",
+    "name": "IC1795",
+    "type": "Nebula",
+    "ra": 36.43125,
+    "dec": 62.1036111
+  },
+  {
+    "id": "IC2488",
+    "name": "IC2488",
+    "type": "Star cluster",
+    "ra": 141.9083,
+    "dec": -57.0
+  },
+  {
+    "id": "IC349",
+    "name": "IC349",
+    "type": "Nebula",
+    "ra": 56.58875,
+    "dec": 23.9411111
+  },
+  {
+    "id": "IC434",
+    "name": "IC434",
+    "type": "Nebula",
+    "ra": 85.25,
+    "dec": -2.5
+  },
+  {
+    "id": "IC443",
+    "name": "IC443",
+    "type": "Nebula",
+    "ra": 94.51125,
+    "dec": 22.66
+  },
+  {
+    "id": "IC446",
+    "name": "IC446",
+    "type": "Nebula",
+    "ra": 97.779,
+    "dec": 10.4348194
+  },
+  {
+    "id": "IC4603",
+    "name": "IC4603",
+    "type": "Nebula",
+    "ra": 246.5,
+    "dec": -24.4
+  },
+  {
+    "id": "IC4651",
+    "name": "IC4651",
+    "type": "Star cluster",
+    "ra": 261.2,
+    "dec": -49.93
+  },
+  {
+    "id": "IC5146",
+    "name": "IC5146",
+    "type": "Nebula",
+    "ra": 328.35,
+    "dec": 47.2667
+  },
+  {
+    "id": "IC5148",
+    "name": "IC5148",
+    "type": "Nebula",
+    "ra": 329.8966708,
+    "dec": -39.3855611
+  },
+  {
+    "id": "IC59",
+    "name": "IC59",
+    "type": "Nebula",
+    "ra": 14.4266667,
+    "dec": 61.0832778
+  },
+  {
+    "id": "LMC N49",
+    "name": "LMC N49",
+    "type": "Nebula",
+    "ra": 81.5,
+    "dec": -66.08
+  },
+  {
+    "id": "M1",
+    "name": "M1",
+    "type": "Nebula",
+    "ra": 83.6330833,
+    "dec": 22.0145
+  },
+  {
+    "id": "M10",
+    "name": "M10",
+    "type": "Star cluster",
+    "ra": 254.2877083,
+    "dec": -4.1003056
+  },
+  {
+    "id": "M101",
+    "name": "M101",
+    "type": "Galaxy",
+    "ra": 210.802125,
+    "dec": 54.3480833
+  },
+  {
+    "id": "M103",
+    "name": "M103",
+    "type": "Star cluster",
+    "ra": 23.3458,
+    "dec": 60.65
+  },
+  {
+    "id": "M106",
+    "name": "M106",
+    "type": "Galaxy",
+    "ra": 184.74,
+    "dec": 47.3
+  },
+  {
+    "id": "M107",
+    "name": "M107",
+    "type": "Star cluster",
+    "ra": 248.13275,
+    "dec": -13.0537778
+  },
+  {
+    "id": "M109",
+    "name": "M109",
+    "type": "Galaxy",
+    "ra": 179.4,
+    "dec": 53.37
+  },
+  {
+    "id": "M110",
+    "name": "M110",
+    "type": "Galaxy",
+    "ra": 10.0919792,
+    "dec": 41.6853
+  },
+  {
+    "id": "M13",
+    "name": "M13",
+    "type": "Star cluster",
+    "ra": 250.423475,
+    "dec": 36.4613194
+  },
+  {
+    "id": "M15",
+    "name": "M15",
+    "type": "Star cluster",
+    "ra": 322.4930417,
+    "dec": 12.167
+  },
+  {
+    "id": "M16",
+    "name": "M16",
+    "type": "Star cluster",
+    "ra": 274.7,
+    "dec": -13.8067
+  },
+  {
+    "id": "M17",
+    "name": "M17",
+    "type": "Nebula",
+    "ra": 275.3,
+    "dec": -16.14
+  },
+  {
+    "id": "M18",
+    "name": "M18",
+    "type": "Star cluster",
+    "ra": 274.9917,
+    "dec": -17.1017
+  },
+  {
+    "id": "M19",
+    "name": "M19",
+    "type": "Star cluster",
+    "ra": 255.6570417,
+    "dec": -26.2679444
+  },
+  {
+    "id": "M2",
+    "name": "M2",
+    "type": "Star cluster",
+    "ra": 323.3625833,
+    "dec": -0.82325
+  },
+  {
+    "id": "M20",
+    "name": "M20",
+    "type": "Nebula",
+    "ra": 270.675,
+    "dec": -22.9717
+  },
+  {
+    "id": "M21",
+    "name": "M21",
+    "type": "Star cluster",
+    "ra": 271.0542,
+    "dec": -22.49
+  },
+  {
+    "id": "M22",
+    "name": "M22",
+    "type": "Star cluster",
+    "ra": 279.09975,
+    "dec": -23.90475
+  },
+  {
+    "id": "M26",
+    "name": "M26",
+    "type": "Star cluster",
+    "ra": 281.325,
+    "dec": -9.3833
+  },
+  {
+    "id": "M27",
+    "name": "M27",
+    "type": "Nebula",
+    "ra": 299.9015792,
+    "dec": 22.7210417
+  },
+  {
+    "id": "M29",
+    "name": "M29",
+    "type": "Star cluster",
+    "ra": 305.9833,
+    "dec": 38.5233
+  },
+  {
+    "id": "M30",
+    "name": "M30",
+    "type": "Star cluster",
+    "ra": 325.0921667,
+    "dec": -23.1798611
+  },
+  {
+    "id": "M32",
+    "name": "M32",
+    "type": "Galaxy",
+    "ra": 10.6742708,
+    "dec": 40.8651694
+  },
+  {
+    "id": "M33",
+    "name": "M33",
+    "type": "Galaxy",
+    "ra": 23.46,
+    "dec": 30.65994
+  },
+  {
+    "id": "M36",
+    "name": "M36",
+    "type": "Star cluster",
+    "ra": 84.075,
+    "dec": 34.14
+  },
+  {
+    "id": "M37",
+    "name": "M37",
+    "type": "Star cluster",
+    "ra": 88.075,
+    "dec": 32.5533
+  },
+  {
+    "id": "M38",
+    "name": "M38",
+    "type": "Star cluster",
+    "ra": 82.1792,
+    "dec": 35.855
+  },
+  {
+    "id": "M4",
+    "name": "M4",
+    "type": "Star cluster",
+    "ra": 245.9,
+    "dec": -26.53
+  },
+  {
+    "id": "M42",
+    "name": "M42",
+    "type": "Nebula",
+    "ra": 83.8220833,
+    "dec": -5.3911111
+  },
+  {
+    "id": "M43",
+    "name": "M43",
+    "type": "Nebula",
+    "ra": 83.8791667,
+    "dec": -5.27
+  },
+  {
+    "id": "M47",
+    "name": "M47",
+    "type": "Star cluster",
+    "ra": 114.1458333,
+    "dec": -14.4833333
+  },
+  {
+    "id": "M48",
+    "name": "M48",
+    "type": "Star cluster",
+    "ra": 123.4291667,
+    "dec": -5.75
+  },
+  {
+    "id": "M49",
+    "name": "M49",
+    "type": "Galaxy",
+    "ra": 187.44,
+    "dec": 8.00041
+  },
+  {
+    "id": "M5",
+    "name": "M5",
+    "type": "Star cluster",
+    "ra": 229.6384167,
+    "dec": 2.0810278
+  },
+  {
+    "id": "M50",
+    "name": "M50",
+    "type": "Star cluster",
+    "ra": 105.6979208,
+    "dec": -8.3377806
+  },
+  {
+    "id": "M51",
+    "name": "M51",
+    "type": "Galaxy",
+    "ra": 202.47,
+    "dec": 47.19526
+  },
+  {
+    "id": "M52",
+    "name": "M52",
+    "type": "Star cluster",
+    "ra": 351.2,
+    "dec": 61.5933
+  },
+  {
+    "id": "M57",
+    "name": "M57",
+    "type": "Nebula",
+    "ra": 283.3961625,
+    "dec": 33.029175
+  },
+  {
+    "id": "M59",
+    "name": "M59",
+    "type": "Galaxy",
+    "ra": 190.51,
+    "dec": 11.64693
+  },
+  {
+    "id": "M64",
+    "name": "M64",
+    "type": "Galaxy",
+    "ra": 194.18,
+    "dec": 21.68
+  },
+  {
+    "id": "M71",
+    "name": "M71",
+    "type": "Star cluster",
+    "ra": 298.44,
+    "dec": 18.77919444
+  },
+  {
+    "id": "M72",
+    "name": "M72",
+    "type": "Star cluster",
+    "ra": 313.3654167,
+    "dec": -12.5373056
+  },
+  {
+    "id": "M74",
+    "name": "M74",
+    "type": "Galaxy",
+    "ra": 24.17405,
+    "dec": 15.7834611
+  },
+  {
+    "id": "M76",
+    "name": "M76",
+    "type": "Nebula",
+    "ra": 25.58,
+    "dec": 51.58
+  },
+  {
+    "id": "M78",
+    "name": "M78",
+    "type": "Nebula",
+    "ra": 86.6945792,
+    "dec": 0.0138889
+  },
+  {
+    "id": "M8",
+    "name": "M8",
+    "type": "Nebula",
+    "ra": 270.9042,
+    "dec": -24.3867
+  },
+  {
+    "id": "M80",
+    "name": "M80",
+    "type": "Star cluster",
+    "ra": 244.26,
+    "dec": -22.98
+  },
+  {
+    "id": "M81",
+    "name": "M81",
+    "type": "Galaxy",
+    "ra": 148.8882208,
+    "dec": 69.0652944
+  },
+  {
+    "id": "M82",
+    "name": "M82",
+    "type": "Galaxy",
+    "ra": 148.9674583,
+    "dec": 69.6802222
+  },
+  {
+    "id": "M83",
+    "name": "M83",
+    "type": "Galaxy",
+    "ra": 204.25,
+    "dec": -29.87
+  },
+  {
+    "id": "M84",
+    "name": "M84",
+    "type": "Galaxy",
+    "ra": 186.27,
+    "dec": 12.89
+  },
+  {
+    "id": "M87",
+    "name": "M87",
+    "type": "Galaxy",
+    "ra": 187.71,
+    "dec": 12.39
+  },
+  {
+    "id": "M88",
+    "name": "M88",
+    "type": "Galaxy",
+    "ra": 188.0,
+    "dec": 14.42041
+  },
+  {
+    "id": "M9",
+    "name": "M9",
+    "type": "Star cluster",
+    "ra": 259.7990833,
+    "dec": -18.51625
+  },
+  {
+    "id": "M90",
+    "name": "M90",
+    "type": "Galaxy",
+    "ra": 189.21,
+    "dec": 13.1637
+  },
+  {
+    "id": "M91",
+    "name": "M91",
+    "type": "Galaxy",
+    "ra": 188.86,
+    "dec": 14.5
+  },
+  {
+    "id": "M92",
+    "name": "M92",
+    "type": "Star cluster",
+    "ra": 259.28,
+    "dec": 43.13594
+  },
+  {
+    "id": "M93",
+    "name": "M93",
+    "type": "Star cluster",
+    "ra": 116.125,
+    "dec": -23.8566667
+  },
+  {
+    "id": "M96",
+    "name": "M96",
+    "type": "Galaxy",
+    "ra": 161.69,
+    "dec": 11.82
+  },
+  {
+    "id": "M97",
+    "name": "M97",
+    "type": "Nebula",
+    "ra": 168.7,
+    "dec": 55.02
+  },
+  {
+    "id": "Maffei 1?",
+    "name": "Maffei 1?",
+    "type": "Galaxy",
+    "ra": 3914779.0,
+    "dec": 59.65
+  },
+  {
+    "id": "Mayer2",
+    "name": "Mayer2",
+    "type": "Star cluster",
+    "ra": 64.9375,
+    "dec": 53.1667
+  },
+  {
+    "id": "NG 2359",
+    "name": "NG 2359",
+    "type": "Nebula",
+    "ra": 109.63,
+    "dec": -13.23
+  },
+  {
+    "id": "NGC 104",
+    "name": "NGC 104",
+    "type": "Star cluster",
+    "ra": 6.02,
+    "dec": -72.08
+  },
+  {
+    "id": "NGC 1097",
+    "name": "NGC 1097",
+    "type": "Galaxy",
+    "ra": 41.58,
+    "dec": -30.27
+  },
+  {
+    "id": "NGC 1187",
+    "name": "NGC 1187",
+    "type": "Galaxy",
+    "ra": 45.66,
+    "dec": -22.87
+  },
+  {
+    "id": "NGC 1300",
+    "name": "NGC 1300",
+    "type": "Galaxy",
+    "ra": 49.92,
+    "dec": -19.41
+  },
+  {
+    "id": "NGC 1316",
+    "name": "NGC 1316",
+    "type": "Galaxy",
+    "ra": 50.67,
+    "dec": -37.21
+  },
+  {
+    "id": "NGC 1333",
+    "name": "NGC 1333",
+    "type": "Nebula",
+    "ra": 52.3,
+    "dec": 31.31
+  },
+  {
+    "id": "NGC 1360",
+    "name": "NGC 1360",
+    "type": "Nebula",
+    "ra": 53.31,
+    "dec": -25.87
+  },
+  {
+    "id": "NGC 1365",
+    "name": "NGC 1365",
+    "type": "Galaxy",
+    "ra": 53.4,
+    "dec": -36.14
+  },
+  {
+    "id": "NGC 1399",
+    "name": "NGC 1399",
+    "type": "Galaxy",
+    "ra": 54.62,
+    "dec": -35.45
+  },
+  {
+    "id": "NGC 1427A",
+    "name": "NGC 1427A",
+    "type": "Galaxy",
+    "ra": 55.04,
+    "dec": -35.63
+  },
+  {
+    "id": "NGC 1491",
+    "name": "NGC 1491",
+    "type": "Nebula",
+    "ra": 60.82,
+    "dec": 51.31549
+  },
+  {
+    "id": "NGC 1499",
+    "name": "NGC 1499",
+    "type": "Nebula",
+    "ra": 60.83,
+    "dec": 36.42
+  },
+  {
+    "id": "NGC 1512/1510",
+    "name": "NGC 1512/1510",
+    "type": "Galaxy",
+    "ra": 60.92,
+    "dec": -43.38
+  },
+  {
+    "id": "NGC 1532",
+    "name": "NGC 1532",
+    "type": "Galaxy",
+    "ra": 63.02,
+    "dec": -32.87
+  },
+  {
+    "id": "NGC 1549",
+    "name": "NGC 1549",
+    "type": "Galaxy",
+    "ra": 63.94,
+    "dec": -55.59
+  },
+  {
+    "id": "NGC 1553",
+    "name": "NGC 1553",
+    "type": "Galaxy",
+    "ra": 64.04,
+    "dec": -55.78
+  },
+  {
+    "id": "NGC 1569",
+    "name": "NGC 1569",
+    "type": "Galaxy",
+    "ra": 67.7,
+    "dec": 64.84792222
+  },
+  {
+    "id": "NGC 1579",
+    "name": "NGC 1579",
+    "type": "Nebula",
+    "ra": 67.55,
+    "dec": 35.28
+  },
+  {
+    "id": "NGC 1600",
+    "name": "NGC 1600",
+    "type": "Galaxy",
+    "ra": 67.92,
+    "dec": -5.09
+  },
+  {
+    "id": "NGC 1763",
+    "name": "NGC 1763",
+    "type": "Nebula",
+    "ra": 74.21,
+    "dec": -66.41
+  },
+  {
+    "id": "NGC 1817",
+    "name": "NGC 1817",
+    "type": "Star cluster",
+    "ra": 78.06,
+    "dec": 16.69
+  },
+  {
+    "id": "NGC 1936",
+    "name": "NGC 1936",
+    "type": "Nebula",
+    "ra": 80.55,
+    "dec": -67.98
+  },
+  {
+    "id": "NGC 2014",
+    "name": "NGC 2014",
+    "type": "Nebula",
+    "ra": 83.1,
+    "dec": -67.69
+  },
+  {
+    "id": "NGC 2024",
+    "name": "NGC 2024",
+    "type": "Nebula",
+    "ra": 85.43,
+    "dec": -1.84
+  },
+  {
+    "id": "NGC 2070",
+    "name": "NGC 2070",
+    "type": "Nebula",
+    "ra": 84.68,
+    "dec": -69.1
+  },
+  {
+    "id": "NGC 2169",
+    "name": "NGC 2169",
+    "type": "Star cluster",
+    "ra": 92.1,
+    "dec": 13.99
+  },
+  {
+    "id": "NGC 2192?",
+    "name": "NGC 2192?",
+    "type": "Star cluster",
+    "ra": 93.82,
+    "dec": 39.87
+  },
+  {
+    "id": "NGC 2204",
+    "name": "NGC 2204",
+    "type": "Star cluster",
+    "ra": 93.89,
+    "dec": -18.67
+  },
+  {
+    "id": "NGC 2266",
+    "name": "NGC 2266",
+    "type": "Star cluster",
+    "ra": 100.83,
+    "dec": 26.99
+  },
+  {
+    "id": "NGC 2298",
+    "name": "NGC 2298",
+    "type": "Star cluster",
+    "ra": 102.25,
+    "dec": -36.01
+  },
+  {
+    "id": "NGC 2366",
+    "name": "NGC 2366",
+    "type": "Galaxy",
+    "ra": 112.22511221604,
+    "dec": 69.21
+  },
+  {
+    "id": "NGC 2392",
+    "name": "NGC 2392",
+    "type": "Nebula",
+    "ra": 112.29,
+    "dec": 20.91
+  },
+  {
+    "id": "NGC 2419",
+    "name": "NGC 2419",
+    "type": "Star cluster",
+    "ra": 114.54,
+    "dec": 38.88017
+  },
+  {
+    "id": "NGC 2442",
+    "name": "NGC 2442",
+    "type": "Galaxy",
+    "ra": 114.1,
+    "dec": -69.53
+  },
+  {
+    "id": "NGC 2453",
+    "name": "NGC 2453",
+    "type": "Star cluster",
+    "ra": 116.9,
+    "dec": -27.19
+  },
+  {
+    "id": "NGC 246",
+    "name": "NGC 246",
+    "type": "Nebula",
+    "ra": 11.76,
+    "dec": -11.87
+  },
+  {
+    "id": "NGC 2477",
+    "name": "NGC 2477",
+    "type": "Star cluster",
+    "ra": 118.04,
+    "dec": -38.53
+  },
+  {
+    "id": "NGC 2506",
+    "name": "NGC 2506",
+    "type": "Star cluster",
+    "ra": 120.0,
+    "dec": -10.77
+  },
+  {
+    "id": "NGC 252",
+    "name": "NGC 252",
+    "type": "Galaxy",
+    "ra": 12.01,
+    "dec": 27.62
+  },
+  {
+    "id": "NGC 253",
+    "name": "NGC 253",
+    "type": "Galaxy",
+    "ra": 11.89,
+    "dec": -25.29
+  },
+  {
+    "id": "NGC 2655",
+    "name": "NGC 2655",
+    "type": "Galaxy",
+    "ra": 133.91,
+    "dec": 78.22
+  },
+  {
+    "id": "NGC 2736",
+    "name": "NGC 2736",
+    "type": "Nebula",
+    "ra": 135.07,
+    "dec": -45.92
+  },
+  {
+    "id": "NGC 288",
+    "name": "NGC 288",
+    "type": "Star cluster",
+    "ra": 13.19,
+    "dec": -26.58
+  },
+  {
+    "id": "NGC 2899",
+    "name": "NGC 2899",
+    "type": "Nebula",
+    "ra": 141.76,
+    "dec": -56.11
+  },
+  {
+    "id": "NGC 2903",
+    "name": "NGC 2903",
+    "type": "Galaxy",
+    "ra": 143.04,
+    "dec": 21.5
+  },
+  {
+    "id": "NGC 2915",
+    "name": "NGC 2915",
+    "type": "Galaxy",
+    "ra": 141.55,
+    "dec": -76.63
+  },
+  {
+    "id": "NGC 2997",
+    "name": "NGC 2997",
+    "type": "Galaxy",
+    "ra": 146.41,
+    "dec": -31.19
+  },
+  {
+    "id": "NGC 3109",
+    "name": "NGC 3109",
+    "type": "Galaxy",
+    "ra": 150.78,
+    "dec": 26.16
+  },
+  {
+    "id": "NGC 3115",
+    "name": "NGC 3115",
+    "type": "Galaxy",
+    "ra": 151.31,
+    "dec": -7.72
+  },
+  {
+    "id": "NGC 3184",
+    "name": "NGC 3184",
+    "type": "Galaxy",
+    "ra": 154.57,
+    "dec": 41.42
+  },
+  {
+    "id": "NGC 3227",
+    "name": "NGC 3227",
+    "type": "Galaxy",
+    "ra": 155.88,
+    "dec": 19.87
+  },
+  {
+    "id": "NGC 3242",
+    "name": "NGC 3242",
+    "type": "Nebula",
+    "ra": 156.19,
+    "dec": -18.64
+  },
+  {
+    "id": "NGC 3256",
+    "name": "NGC 3256",
+    "type": "Galaxy",
+    "ra": 156.96,
+    "dec": -43.9
+  },
+  {
+    "id": "NGC 3293",
+    "name": "NGC 3293",
+    "type": "Star cluster",
+    "ra": 158.85,
+    "dec": -58.23
+  },
+  {
+    "id": "NGC 3372",
+    "name": "NGC 3372",
+    "type": "Nebula",
+    "ra": 161.08,
+    "dec": -59.89
+  },
+  {
+    "id": "NGC 346",
+    "name": "NGC 346",
+    "type": "Nebula",
+    "ra": 14.77,
+    "dec": -72.18
+  },
+  {
+    "id": "NGC 3585",
+    "name": "NGC 3585",
+    "type": "Galaxy",
+    "ra": 168.32,
+    "dec": -26.75
+  },
+  {
+    "id": "NGC 3603",
+    "name": "NGC 3603",
+    "type": "Nebula",
+    "ra": 168.83,
+    "dec": -61.26
+  },
+  {
+    "id": "NGC 3610",
+    "name": "NGC 3610",
+    "type": "Galaxy",
+    "ra": 169.61,
+    "dec": 58.79
+  },
+  {
+    "id": "NGC 3921",
+    "name": "NGC 3921",
+    "type": "Galaxy",
+    "ra": 177.78,
+    "dec": 50.08
+  },
+  {
+    "id": "NGC 4125",
+    "name": "NGC 4125",
+    "type": "Galaxy",
+    "ra": 182.03,
+    "dec": 65.17
+  },
+  {
+    "id": "NGC 4214",
+    "name": "NGC 4214",
+    "type": "Galaxy",
+    "ra": 183.91,
+    "dec": 36.33
+  },
+  {
+    "id": "NGC 4449",
+    "name": "NGC 4449",
+    "type": "Galaxy",
+    "ra": 187.05,
+    "dec": 40.09
+  },
+  {
+    "id": "NGC 4589",
+    "name": "NGC 4589",
+    "type": "Galaxy",
+    "ra": 189.35,
+    "dec": 74.19
+  },
+  {
+    "id": "NGC 4666?",
+    "name": "NGC 4666?",
+    "type": "Galaxy",
+    "ra": 191.29,
+    "dec": -0.46
+  },
+  {
+    "id": "NGC 4676A/B",
+    "name": "NGC 4676A/B",
+    "type": "Galaxy",
+    "ra": 191.54,
+    "dec": 30.73
+  },
+  {
+    "id": "NGC 4696",
+    "name": "NGC 4696",
+    "type": "Galaxy",
+    "ra": 192.21,
+    "dec": -41.31
+  },
+  {
+    "id": "NGC 4755",
+    "name": "NGC 4755",
+    "type": "Star cluster",
+    "ra": 193.42,
+    "dec": -60.36
+  },
+  {
+    "id": "NGC 5053",
+    "name": "NGC 5053",
+    "type": "Star cluster",
+    "ra": 199.11,
+    "dec": 17.70083
+  },
+  {
+    "id": "NGC 5068",
+    "name": "NGC 5068",
+    "type": "Galaxy",
+    "ra": 199.73,
+    "dec": -21.04
+  },
+  {
+    "id": "NGC 5128",
+    "name": "NGC 5128",
+    "type": "Galaxy",
+    "ra": 201.37,
+    "dec": -43.02
+  },
+  {
+    "id": "NGC 5139",
+    "name": "NGC 5139",
+    "type": "Star cluster",
+    "ra": 201.7,
+    "dec": -47.48
+  },
+  {
+    "id": "NGC 520",
+    "name": "NGC 520",
+    "type": "Galaxy",
+    "ra": 21.15,
+    "dec": 3.79
+  },
+  {
+    "id": "NGC 5364",
+    "name": "NGC 5364",
+    "type": "Galaxy",
+    "ra": 209.05,
+    "dec": 5.01
+  },
+  {
+    "id": "NGC 5474",
+    "name": "NGC 5474",
+    "type": "Galaxy",
+    "ra": 211.26,
+    "dec": 53.66
+  },
+  {
+    "id": "NGC 55",
+    "name": "NGC 55",
+    "type": "Galaxy",
+    "ra": 3.72333333,
+    "dec": -39.19666667
+  },
+  {
+    "id": "NGC 5982",
+    "name": "NGC 5982",
+    "type": "Galaxy",
+    "ra": 234.67,
+    "dec": 59.36
+  },
+  {
+    "id": "NGC 6231",
+    "name": "NGC 6231",
+    "type": "Star cluster",
+    "ra": 253.53,
+    "dec": -41.82
+  },
+  {
+    "id": "NGC 6240",
+    "name": "NGC 6240",
+    "type": "Galaxy",
+    "ra": 253.25,
+    "dec": 2.4
+  },
+  {
+    "id": "NGC 6334",
+    "name": "NGC 6334",
+    "type": "Nebula",
+    "ra": 260.21,
+    "dec": -36.12
+  },
+  {
+    "id": "NGC 6384",
+    "name": "NGC 6384",
+    "type": "Galaxy",
+    "ra": 263.1,
+    "dec": 7.06
+  },
+  {
+    "id": "NGC 6559",
+    "name": "NGC 6559",
+    "type": "Nebula",
+    "ra": 272.5,
+    "dec": -24.0
+  },
+  {
+    "id": "NGC 6590",
+    "name": "NGC 6590",
+    "type": "Nebula",
+    "ra": 274.28,
+    "dec": -19.87
+  },
+  {
+    "id": "NGC 660",
+    "name": "NGC 660",
+    "type": "Galaxy",
+    "ra": 25.76,
+    "dec": 13.65
+  },
+  {
+    "id": "NGC 663",
+    "name": "NGC 663",
+    "type": "Star cluster",
+    "ra": 26.54,
+    "dec": 61.24
+  },
+  {
+    "id": "NGC 6729",
+    "name": "NGC 6729",
+    "type": "Nebula",
+    "ra": 285.44,
+    "dec": -36.96
+  },
+  {
+    "id": "NGC 6744",
+    "name": "NGC 6744",
+    "type": "Galaxy",
+    "ra": 287.44,
+    "dec": -63.86
+  },
+  {
+    "id": "NGC 6749",
+    "name": "NGC 6749",
+    "type": "Star cluster",
+    "ra": 286.31,
+    "dec": 1.9
+  },
+  {
+    "id": "NGC 676",
+    "name": "NGC 676",
+    "type": "Galaxy",
+    "ra": 27.24,
+    "dec": 5.91
+  },
+  {
+    "id": "NGC 6781",
+    "name": "NGC 6781",
+    "type": "Nebula",
+    "ra": 289.62,
+    "dec": 6.54
+  },
+  {
+    "id": "NGC 6791",
+    "name": "NGC 6791",
+    "type": "Star cluster",
+    "ra": 290.22,
+    "dec": 37.77
+  },
+  {
+    "id": "NGC 6802",
+    "name": "NGC 6802",
+    "type": "Star cluster",
+    "ra": 292.65,
+    "dec": 20.26
+  },
+  {
+    "id": "NGC 6822",
+    "name": "NGC 6822",
+    "type": "Galaxy",
+    "ra": 296.23,
+    "dec": -14.8
+  },
+  {
+    "id": "NGC 6861",
+    "name": "NGC 6861",
+    "type": "Galaxy",
+    "ra": 301.83,
+    "dec": 48.37
+  },
+  {
+    "id": "NGC 6872",
+    "name": "NGC 6872",
+    "type": "Galaxy",
+    "ra": 304.24,
+    "dec": -70.77
+  },
+  {
+    "id": "NGC 6946",
+    "name": "NGC 6946",
+    "type": "Galaxy",
+    "ra": 308.72,
+    "dec": 60.15
+  },
+  {
+    "id": "NGC 6951",
+    "name": "NGC 6951",
+    "type": "Galaxy",
+    "ra": 309.31,
+    "dec": 66.11
+  },
+  {
+    "id": "NGC 6960 (Veil Nebula)",
+    "name": "NGC 6960 (Veil Nebula)",
+    "type": "Nebula",
+    "ra": 311.41,
+    "dec": 30.71
+  },
+  {
+    "id": "NGC 7293",
+    "name": "NGC 7293",
+    "type": "Nebula",
+    "ra": 337.41,
+    "dec": -20.84
+  },
+  {
+    "id": "NGC 752",
+    "name": "NGC 752",
+    "type": "Star cluster",
+    "ra": 29.42,
+    "dec": 37.79
+  },
+  {
+    "id": "NGC 7606",
+    "name": "NGC 7606",
+    "type": "Galaxy",
+    "ra": 349.77,
+    "dec": -8.49
+  },
+  {
+    "id": "NGC 7619",
+    "name": "NGC 7619",
+    "type": "Galaxy",
+    "ra": 350.06,
+    "dec": 8.21
+  },
+  {
+    "id": "NGC 7752/7753",
+    "name": "NGC 7752/7753",
+    "type": "Galaxy",
+    "ra": 356.76,
+    "dec": 29.47
+  },
+  {
+    "id": "NGC 7789",
+    "name": "NGC 7789",
+    "type": "Star cluster",
+    "ra": 359.35,
+    "dec": 56.71
+  },
+  {
+    "id": "NGC 7814",
+    "name": "NGC 7814",
+    "type": "Galaxy",
+    "ra": 0.81,
+    "dec": 16.15
+  },
+  {
+    "id": "NGC 7822",
+    "name": "NGC 7822",
+    "type": "Nebula",
+    "ra": 0.29,
+    "dec": 67.42138889
+  },
+  {
+    "id": "NGC 925",
+    "name": "NGC 925",
+    "type": "Galaxy",
+    "ra": 36.82,
+    "dec": 22.58
+  },
+  {
+    "id": "NGC0371",
+    "name": "NGC0371",
+    "type": "Star cluster",
+    "ra": 15.8542,
+    "dec": -72.0733
+  },
+  {
+    "id": "NGC1003",
+    "name": "NGC1003",
+    "type": "Galaxy",
+    "ra": 39.8203875,
+    "dec": 40.8722917
+  },
+  {
+    "id": "NGC1023",
+    "name": "NGC1023",
+    "type": "Galaxy",
+    "ra": 40.10005,
+    "dec": 39.06325
+  },
+  {
+    "id": "NGC1049",
+    "name": "NGC1049",
+    "type": "Star cluster",
+    "ra": 39.9514583,
+    "dec": -34.2578333
+  },
+  {
+    "id": "NGC1140",
+    "name": "NGC1140",
+    "type": "Galaxy",
+    "ra": 43.63975833,
+    "dec": -10.0285
+  },
+  {
+    "id": "NGC1179",
+    "name": "NGC1179",
+    "type": "Galaxy",
+    "ra": 45.6600833,
+    "dec": -18.8976111
+  },
+  {
+    "id": "NGC1193",
+    "name": "NGC1193",
+    "type": "Star cluster",
+    "ra": 46.4833,
+    "dec": 44.3833306
+  },
+  {
+    "id": "NGC121",
+    "name": "NGC121",
+    "type": "Star cluster",
+    "ra": 6.7041708,
+    "dec": -71.5361111
+  },
+  {
+    "id": "NGC1232",
+    "name": "NGC1232",
+    "type": "Galaxy",
+    "ra": 47.4396417,
+    "dec": -20.5793
+  },
+  {
+    "id": "NGC1300",
+    "name": "NGC1300",
+    "type": "Galaxy",
+    "ra": 49.9211625,
+    "dec": -19.4113611
+  },
+  {
+    "id": "NGC1325",
+    "name": "NGC1325",
+    "type": "Galaxy",
+    "ra": 51.1065208,
+    "dec": -21.5440417
+  },
+  {
+    "id": "NGC1332",
+    "name": "NGC1332",
+    "type": "Galaxy",
+    "ra": 51.5721708,
+    "dec": -21.3353694
+  },
+  {
+    "id": "NGC1348",
+    "name": "NGC1348",
+    "type": "Star cluster",
+    "ra": 53.4654208,
+    "dec": 51.4358306
+  },
+  {
+    "id": "NGC1385",
+    "name": "NGC1385",
+    "type": "Galaxy",
+    "ra": 54.3680125,
+    "dec": -24.5012778
+  },
+  {
+    "id": "NGC1395",
+    "name": "NGC1395",
+    "type": "Galaxy",
+    "ra": 54.6241208,
+    "dec": -23.0276917
+  },
+  {
+    "id": "NGC1407",
+    "name": "NGC1407",
+    "type": "Galaxy",
+    "ra": 55.0496,
+    "dec": -18.5803778
+  },
+  {
+    "id": "NGC1426",
+    "name": "NGC1426",
+    "type": "Galaxy",
+    "ra": 55.7046333,
+    "dec": -22.1083861
+  },
+  {
+    "id": "NGC1491",
+    "name": "NGC1491",
+    "type": "Nebula",
+    "ra": 60.81625,
+    "dec": 51.315
+  },
+  {
+    "id": "NGC1501",
+    "name": "NGC1501",
+    "type": "Nebula",
+    "ra": 61.7474583,
+    "dec": 60.9206667
+  },
+  {
+    "id": "NGC1514",
+    "name": "NGC1514",
+    "type": "Nebula",
+    "ra": 62.3207667,
+    "dec": 30.7759611
+  },
+  {
+    "id": "NGC1532",
+    "name": "NGC1532",
+    "type": "Galaxy",
+    "ra": 63.0181,
+    "dec": -32.8742
+  },
+  {
+    "id": "NGC1555",
+    "name": "NGC1555",
+    "type": "Nebula",
+    "ra": 65.4879208,
+    "dec": 19.5352806
+  },
+  {
+    "id": "NGC1605",
+    "name": "NGC1605",
+    "type": "Star cluster",
+    "ra": 68.75,
+    "dec": 45.25
+  },
+  {
+    "id": "NGC1624",
+    "name": "NGC1624",
+    "type": "Star cluster",
+    "ra": 70.15,
+    "dec": 50.4616694
+  },
+  {
+    "id": "NGC1788",
+    "name": "NGC1788",
+    "type": "Nebula",
+    "ra": 76.725,
+    "dec": -3.3417
+  },
+  {
+    "id": "NGC1798",
+    "name": "NGC1798",
+    "type": "Star cluster",
+    "ra": 77.975,
+    "dec": 47.633
+  },
+  {
+    "id": "NGC185",
+    "name": "NGC185",
+    "type": "Galaxy",
+    "ra": 9.7415417,
+    "dec": 48.3373778
+  },
+  {
+    "id": "NGC1883",
+    "name": "NGC1883",
+    "type": "Star cluster",
+    "ra": 81.475,
+    "dec": 46.49
+  },
+  {
+    "id": "NGC1931",
+    "name": "NGC1931",
+    "type": "Nebula",
+    "ra": 82.8608292,
+    "dec": 34.2494389
+  },
+  {
+    "id": "NGC1999",
+    "name": "NGC1999",
+    "type": "Nebula",
+    "ra": 84.1042,
+    "dec": -6.7117
+  },
+  {
+    "id": "NGC2024",
+    "name": "NGC2024",
+    "type": "Nebula",
+    "ra": 85.4292,
+    "dec": -1.8417
+  },
+  {
+    "id": "NGC2129",
+    "name": "NGC2129",
+    "type": "Star cluster",
+    "ra": 90.2792,
+    "dec": 23.3217
+  },
+  {
+    "id": "NGC2146",
+    "name": "NGC2146",
+    "type": "Galaxy",
+    "ra": 94.657125,
+    "dec": 78.3570194
+  },
+  {
+    "id": "NGC2158",
+    "name": "NGC2158",
+    "type": "Star cluster",
+    "ra": 91.8542,
+    "dec": 24.0967
+  },
+  {
+    "id": "NGC2169",
+    "name": "NGC2169",
+    "type": "Star cluster",
+    "ra": 92.125,
+    "dec": 13.967
+  },
+  {
+    "id": "NGC2186",
+    "name": "NGC2186",
+    "type": "Star cluster",
+    "ra": 93.0292,
+    "dec": 5.4583
+  },
+  {
+    "id": "NGC2207",
+    "name": "NGC2207",
+    "type": "Galaxy",
+    "ra": 94.092054,
+    "dec": -21.372722
+  },
+  {
+    "id": "NGC2225",
+    "name": "NGC2225",
+    "type": "Star cluster",
+    "ra": 96.65,
+    "dec": -9.65
+  },
+  {
+    "id": "NGC2245",
+    "name": "NGC2245",
+    "type": "Nebula",
+    "ra": 98.1721708,
+    "dec": 10.1593111
+  },
+  {
+    "id": "NGC2247",
+    "name": "NGC2247",
+    "type": "Nebula",
+    "ra": 98.2683917,
+    "dec": 10.3224611
+  },
+  {
+    "id": "NGC2261",
+    "name": "NGC2261",
+    "type": "Nebula",
+    "ra": 99.7917,
+    "dec": 8.75
+  },
+  {
+    "id": "NGC2266",
+    "name": "NGC2266",
+    "type": "Star cluster",
+    "ra": 100.8,
+    "dec": 26.967
+  },
+  {
+    "id": "NGC2298",
+    "name": "NGC2298",
+    "type": "Star cluster",
+    "ra": 102.2475417,
+    "dec": -36.0053056
+  },
+  {
+    "id": "NGC2359",
+    "name": "NGC2359",
+    "type": "Nebula",
+    "ra": 109.625,
+    "dec": -13.23
+  },
+  {
+    "id": "NGC2392",
+    "name": "NGC2392",
+    "type": "Nebula",
+    "ra": 112.2948583,
+    "dec": 20.9118
+  },
+  {
+    "id": "NGC2403",
+    "name": "NGC2403",
+    "type": "Galaxy",
+    "ra": 114.21415,
+    "dec": 65.6025472
+  },
+  {
+    "id": "NGC2419",
+    "name": "NGC2419",
+    "type": "Star cluster",
+    "ra": 114.5354583,
+    "dec": 38.8819167
+  },
+  {
+    "id": "NGC2438",
+    "name": "NGC2438",
+    "type": "Nebula",
+    "ra": 115.4604583,
+    "dec": -14.7354722
+  },
+  {
+    "id": "NGC2440",
+    "name": "NGC2440",
+    "type": "Nebula",
+    "ra": 115.4787917,
+    "dec": -18.20825
+  },
+  {
+    "id": "NGC246",
+    "name": "NGC246",
+    "type": "Nebula",
+    "ra": 11.7639083,
+    "dec": -11.8719278
+  },
+  {
+    "id": "NGC2467",
+    "name": "NGC2467",
+    "type": "Nebula",
+    "ra": 118.0804208,
+    "dec": -26.4416694
+  },
+  {
+    "id": "NGC2525",
+    "name": "NGC2525",
+    "type": "Galaxy",
+    "ra": 121.4084917,
+    "dec": -11.4270139
+  },
+  {
+    "id": "NGC2613",
+    "name": "NGC2613",
+    "type": "Galaxy",
+    "ra": 128.3451708,
+    "dec": -22.9736694
+  },
+  {
+    "id": "NGC2626",
+    "name": "NGC2626",
+    "type": "Nebula",
+    "ra": 128.8833,
+    "dec": -40.6717
+  },
+  {
+    "id": "NGC2627",
+    "name": "NGC2627",
+    "type": "Star cluster",
+    "ra": 129.3125,
+    "dec": -29.955
+  },
+  {
+    "id": "NGC2655",
+    "name": "NGC2655",
+    "type": "Galaxy",
+    "ra": 133.9072125,
+    "dec": 78.2230833
+  },
+  {
+    "id": "NGC2658",
+    "name": "NGC2658",
+    "type": "Star cluster",
+    "ra": 130.85,
+    "dec": -32.65
+  },
+  {
+    "id": "NGC2660",
+    "name": "NGC2660",
+    "type": "Star cluster",
+    "ra": 130.6583,
+    "dec": -47.2
+  },
+  {
+    "id": "NGC2681",
+    "name": "NGC2681",
+    "type": "Galaxy",
+    "ra": 133.3864125,
+    "dec": 51.3137083
+  },
+  {
+    "id": "NGC2683",
+    "name": "NGC2683",
+    "type": "Galaxy",
+    "ra": 133.1722708,
+    "dec": 33.4218
+  },
+  {
+    "id": "NGC2693",
+    "name": "NGC2693",
+    "type": "Galaxy",
+    "ra": 134.2468583,
+    "dec": 51.3473583
+  },
+  {
+    "id": "NGC281",
+    "name": "NGC281",
+    "type": "Nebula",
+    "ra": 13.1045792,
+    "dec": 56.565
+  },
+  {
+    "id": "NGC2818A",
+    "name": "NGC2818A",
+    "type": "Star cluster",
+    "ra": 139.0320833,
+    "dec": -36.636
+  },
+  {
+    "id": "NGC288",
+    "name": "NGC288",
+    "type": "Star cluster",
+    "ra": 13.1885,
+    "dec": -26.5826111
+  },
+  {
+    "id": "NGC2903",
+    "name": "NGC2903",
+    "type": "Galaxy",
+    "ra": 143.0421292,
+    "dec": 21.5008306
+  },
+  {
+    "id": "NGC3115",
+    "name": "NGC3115",
+    "type": "Galaxy",
+    "ra": 151.31,
+    "dec": -7.72
+  },
+  {
+    "id": "NGC3184",
+    "name": "NGC3184",
+    "type": "Galaxy",
+    "ra": 154.5707708,
+    "dec": 41.4243806
+  },
+  {
+    "id": "NGC3231",
+    "name": "NGC3231",
+    "type": "Star cluster",
+    "ra": 156.7408292,
+    "dec": 66.8152806
+  },
+  {
+    "id": "NGC346",
+    "name": "NGC346",
+    "type": "Star cluster",
+    "ra": 14.825,
+    "dec": -72.18
+  },
+  {
+    "id": "NGC40",
+    "name": "NGC40",
+    "type": "Nebula",
+    "ra": 3.2542083,
+    "dec": 72.5219694
+  },
+  {
+    "id": "NGC4038/4039",
+    "name": "NGC4038/4039",
+    "type": "Galaxy",
+    "ra": 180.48,
+    "dec": -18.88
+  },
+  {
+    "id": "NGC4111",
+    "name": "NGC4111",
+    "type": "Galaxy",
+    "ra": 181.76,
+    "dec": 43.07
+  },
+  {
+    "id": "NGC457",
+    "name": "NGC457",
+    "type": "Star cluster",
+    "ra": 19.8958,
+    "dec": 58.2867
+  },
+  {
+    "id": "NGC5204",
+    "name": "NGC5204",
+    "type": "Galaxy",
+    "ra": 202.4021167,
+    "dec": 58.4187306
+  },
+  {
+    "id": "NGC5466",
+    "name": "NGC5466",
+    "type": "Star cluster",
+    "ra": 211.3637083,
+    "dec": 28.5344444
+  },
+  {
+    "id": "NGC5474",
+    "name": "NGC5474",
+    "type": "Galaxy",
+    "ra": 211.2567,
+    "dec": 53.6622083
+  },
+  {
+    "id": "NGC5617",
+    "name": "NGC5617",
+    "type": "Star cluster",
+    "ra": 217.4333,
+    "dec": -60.7117
+  },
+  {
+    "id": "NGC5694",
+    "name": "NGC5694",
+    "type": "Star cluster",
+    "ra": 219.9021667,
+    "dec": -26.5383333
+  },
+  {
+    "id": "NGC5806",
+    "name": "NGC5806",
+    "type": "Galaxy",
+    "ra": 225.0018,
+    "dec": 1.8912667
+  },
+  {
+    "id": "NGC5812",
+    "name": "NGC5812",
+    "type": "Galaxy",
+    "ra": 225.2321167,
+    "dec": -7.4573139
+  },
+  {
+    "id": "NGC5897",
+    "name": "NGC5897",
+    "type": "Star cluster",
+    "ra": 229.3516667,
+    "dec": -21.0101111
+  },
+  {
+    "id": "NGC5921",
+    "name": "NGC5921",
+    "type": "Galaxy",
+    "ra": 230.4856708,
+    "dec": 5.0705389
+  },
+  {
+    "id": "NGC5964",
+    "name": "NGC5964",
+    "type": "Galaxy",
+    "ra": 234.4015833,
+    "dec": 5.9735833
+  },
+  {
+    "id": "NGC5998",
+    "name": "NGC5998",
+    "type": "Star cluster",
+    "ra": 237.36,
+    "dec": -28.59
+  },
+  {
+    "id": "NGC6015",
+    "name": "NGC6015",
+    "type": "Galaxy",
+    "ra": 237.8551333,
+    "dec": 62.3100306
+  },
+  {
+    "id": "NGC6025",
+    "name": "NGC6025",
+    "type": "Star cluster",
+    "ra": 240.8208,
+    "dec": -60.4317
+  },
+  {
+    "id": "NGC6027",
+    "name": "NGC6027",
+    "type": "Galaxy",
+    "ra": 239.802275,
+    "dec": 20.7634389
+  },
+  {
+    "id": "NGC6041",
+    "name": "NGC6041",
+    "type": "Galaxy",
+    "ra": 241.1489875,
+    "dec": 17.7214444
+  },
+  {
+    "id": "NGC6093",
+    "name": "NGC6093",
+    "type": "Star cluster",
+    "ra": 244.2600417,
+    "dec": -22.9760833
+  },
+  {
+    "id": "NGC6118",
+    "name": "NGC6118",
+    "type": "Galaxy",
+    "ra": 245.4525917,
+    "dec": -2.2834222
+  },
+  {
+    "id": "NGC6144",
+    "name": "NGC6144",
+    "type": "Star cluster",
+    "ra": 246.80775,
+    "dec": -26.0235
+  },
+  {
+    "id": "NGC6181",
+    "name": "NGC6181",
+    "type": "Galaxy",
+    "ra": 248.0873708,
+    "dec": 19.8266028
+  },
+  {
+    "id": "NGC6207",
+    "name": "NGC6207",
+    "type": "Galaxy",
+    "ra": 250.765625,
+    "dec": 36.832425
+  },
+  {
+    "id": "NGC6229",
+    "name": "NGC6229",
+    "type": "Star cluster",
+    "ra": 251.7443375,
+    "dec": 47.5267722
+  },
+  {
+    "id": "NGC6340",
+    "name": "NGC6340",
+    "type": "Galaxy",
+    "ra": 257.6040042,
+    "dec": 72.3043583
+  },
+  {
+    "id": "NGC6341",
+    "name": "NGC6341",
+    "type": "Star cluster",
+    "ra": 259.2807917,
+    "dec": 43.1359444
+  },
+  {
+    "id": "NGC6366",
+    "name": "NGC6366",
+    "type": "Star cluster",
+    "ra": 261.9343333,
+    "dec": -5.0798611
+  },
+  {
+    "id": "NGC637",
+    "name": "NGC637",
+    "type": "Star cluster",
+    "ra": 25.7667,
+    "dec": 64.04
+  },
+  {
+    "id": "NGC6384",
+    "name": "NGC6384",
+    "type": "Galaxy",
+    "ra": 263.1012583,
+    "dec": 7.0602694
+  },
+  {
+    "id": "NGC6426",
+    "name": "NGC6426",
+    "type": "Star cluster",
+    "ra": 266.2279583,
+    "dec": 3.1701389
+  },
+  {
+    "id": "NGC6440",
+    "name": "NGC6440",
+    "type": "Star cluster",
+    "ra": 267.2194583,
+    "dec": -20.3595833
+  },
+  {
+    "id": "NGC6503",
+    "name": "NGC6503",
+    "type": "Galaxy",
+    "ra": 267.360475,
+    "dec": 70.1443417
+  },
+  {
+    "id": "NGC6517",
+    "name": "NGC6517",
+    "type": "Star cluster",
+    "ra": 270.4599,
+    "dec": -8.9595528
+  },
+  {
+    "id": "NGC6522",
+    "name": "NGC6522",
+    "type": "Star cluster",
+    "ra": 270.892,
+    "dec": -30.0339722
+  },
+  {
+    "id": "NGC6535",
+    "name": "NGC6535",
+    "type": "Star cluster",
+    "ra": 270.9604583,
+    "dec": -0.2976389
+  },
+  {
+    "id": "NGC6539",
+    "name": "NGC6539",
+    "type": "Star cluster",
+    "ra": 271.20725,
+    "dec": -7.5858611
+  },
+  {
+    "id": "NGC6553",
+    "name": "NGC6553",
+    "type": "Star cluster",
+    "ra": 272.3153333,
+    "dec": -25.90775
+  },
+  {
+    "id": "NGC6590",
+    "name": "NGC6590",
+    "type": "Nebula",
+    "ra": 274.25,
+    "dec": -19.8817
+  },
+  {
+    "id": "NGC6611",
+    "name": "NGC6611",
+    "type": "Star cluster",
+    "ra": 274.7,
+    "dec": -13.8067
+  },
+  {
+    "id": "NGC6643",
+    "name": "NGC6643",
+    "type": "Galaxy",
+    "ra": 274.9432083,
+    "dec": 74.5683972
+  },
+  {
+    "id": "NGC6654",
+    "name": "NGC6654",
+    "type": "Galaxy",
+    "ra": 276.0313708,
+    "dec": 73.18325
+  },
+  {
+    "id": "NGC6684",
+    "name": "NGC6684",
+    "type": "Galaxy",
+    "ra": 282.2412417,
+    "dec": -65.1734528
+  },
+  {
+    "id": "NGC6703",
+    "name": "NGC6703",
+    "type": "Galaxy",
+    "ra": 281.8285208,
+    "dec": 45.5506472
+  },
+  {
+    "id": "NGC6712",
+    "name": "NGC6712",
+    "type": "Star cluster",
+    "ra": 283.268,
+    "dec": -8.7059722
+  },
+  {
+    "id": "NGC6720",
+    "name": "NGC6720",
+    "type": "Nebula",
+    "ra": 283.3961625,
+    "dec": 33.029175
+  },
+  {
+    "id": "NGC6749",
+    "name": "NGC6749",
+    "type": "Star cluster",
+    "ra": 286.3166708,
+    "dec": 1.9027806
+  },
+  {
+    "id": "NGC6756",
+    "name": "NGC6756",
+    "type": "Star cluster",
+    "ra": 287.175,
+    "dec": 4.683
+  },
+  {
+    "id": "NGC6802",
+    "name": "NGC6802",
+    "type": "Star cluster",
+    "ra": 292.65,
+    "dec": 20.2594389
+  },
+  {
+    "id": "NGC6804",
+    "name": "NGC6804",
+    "type": "Nebula",
+    "ra": 292.8964167,
+    "dec": 9.2253889
+  },
+  {
+    "id": "NGC6814",
+    "name": "NGC6814",
+    "type": "Galaxy",
+    "ra": 295.6690667,
+    "dec": -10.32375
+  },
+  {
+    "id": "NGC6819",
+    "name": "NGC6819",
+    "type": "Star cluster",
+    "ra": 295.325,
+    "dec": 40.1867
+  },
+  {
+    "id": "NGC6826",
+    "name": "NGC6826",
+    "type": "Nebula",
+    "ra": 296.200625,
+    "dec": 50.5250722
+  },
+  {
+    "id": "NGC6838",
+    "name": "NGC6838",
+    "type": "Star cluster",
+    "ra": 298.4437083,
+    "dec": 18.7791944
+  },
+  {
+    "id": "NGC6842",
+    "name": "NGC6842",
+    "type": "Nebula",
+    "ra": 298.7599417,
+    "dec": 29.2887389
+  },
+  {
+    "id": "NGC6866",
+    "name": "NGC6866",
+    "type": "Star cluster",
+    "ra": 300.9792,
+    "dec": 44.1583
+  },
+  {
+    "id": "NGC6872",
+    "name": "NGC6872",
+    "type": "Galaxy",
+    "ra": 304.235012188,
+    "dec": -70.7680754443
+  },
+  {
+    "id": "NGC6888",
+    "name": "NGC6888",
+    "type": "Nebula",
+    "ra": 303.0292,
+    "dec": 38.355
+  },
+  {
+    "id": "NGC6894",
+    "name": "NGC6894",
+    "type": "Nebula",
+    "ra": 304.0998542,
+    "dec": 30.5647694
+  },
+  {
+    "id": "NGC6907",
+    "name": "NGC6907",
+    "type": "Galaxy",
+    "ra": 306.27875,
+    "dec": -24.8083333
+  },
+  {
+    "id": "NGC6910",
+    "name": "NGC6910",
+    "type": "Star cluster",
+    "ra": 305.7833,
+    "dec": 40.775
+  },
+  {
+    "id": "NGC6913",
+    "name": "NGC6913",
+    "type": "Star cluster",
+    "ra": 305.9833,
+    "dec": 38.5233
+  },
+  {
+    "id": "NGC6914",
+    "name": "NGC6914",
+    "type": "Nebula",
+    "ra": 306.25,
+    "dec": 42.3
+  },
+  {
+    "id": "NGC6934",
+    "name": "NGC6934",
+    "type": "Star cluster",
+    "ra": 308.547375,
+    "dec": 7.4044722
+  },
+  {
+    "id": "NGC6946",
+    "name": "NGC6946",
+    "type": "Galaxy",
+    "ra": 308.71805,
+    "dec": 60.1536778
+  },
+  {
+    "id": "NGC6951",
+    "name": "NGC6951",
+    "type": "Galaxy",
+    "ra": 309.3086542,
+    "dec": 66.1056444
+  },
+  {
+    "id": "NGC6960",
+    "name": "NGC6960",
+    "type": "Nebula",
+    "ra": 311.4083292,
+    "dec": 30.7083306
+  },
+  {
+    "id": "NGC7000",
+    "name": "NGC7000",
+    "type": "Nebula",
+    "ra": 314.6958,
+    "dec": 44.33
+  },
+  {
+    "id": "NGC7006",
+    "name": "NGC7006",
+    "type": "Star cluster",
+    "ra": 315.3727708,
+    "dec": 16.1879139
+  },
+  {
+    "id": "NGC7008",
+    "name": "NGC7008",
+    "type": "Nebula",
+    "ra": 315.1354292,
+    "dec": 54.5433833
+  },
+  {
+    "id": "NGC7023",
+    "name": "NGC7023",
+    "type": "Nebula",
+    "ra": 315.40375,
+    "dec": 68.1633306
+  },
+  {
+    "id": "NGC7036",
+    "name": "NGC7036",
+    "type": "Star cluster",
+    "ra": 317.5083,
+    "dec": 15.5183
+  },
+  {
+    "id": "NGC7048",
+    "name": "NGC7048",
+    "type": "Nebula",
+    "ra": 318.5634333,
+    "dec": 46.2882
+  },
+  {
+    "id": "NGC7102",
+    "name": "NGC7102",
+    "type": "Galaxy",
+    "ra": 324.9356083,
+    "dec": 6.2862972
+  },
+  {
+    "id": "NGC7128",
+    "name": "NGC7128",
+    "type": "Star cluster",
+    "ra": 325.9875,
+    "dec": 53.715
+  },
+  {
+    "id": "NGC7129",
+    "name": "NGC7129",
+    "type": "Star cluster",
+    "ra": 325.7333,
+    "dec": 66.1033
+  },
+  {
+    "id": "NGC7213",
+    "name": "NGC7213",
+    "type": "Galaxy",
+    "ra": 332.31775,
+    "dec": -47.1666528
+  },
+  {
+    "id": "NGC7293",
+    "name": "NGC7293",
+    "type": "Nebula",
+    "ra": 337.410625,
+    "dec": -20.8371111
+  },
+  {
+    "id": "NGC7296",
+    "name": "NGC7296",
+    "type": "Star cluster",
+    "ra": 337.0042,
+    "dec": 52.3227806
+  },
+  {
+    "id": "NGC7331",
+    "name": "NGC7331",
+    "type": "Galaxy",
+    "ra": 339.2670917,
+    "dec": 34.4159194
+  },
+  {
+    "id": "NGC7410",
+    "name": "NGC7410",
+    "type": "Galaxy",
+    "ra": 343.7539375,
+    "dec": -39.6613694
+  },
+  {
+    "id": "NGC7418",
+    "name": "NGC7418",
+    "type": "Galaxy",
+    "ra": 344.1506667,
+    "dec": -37.0300778
+  },
+  {
+    "id": "NGC7418A",
+    "name": "NGC7418A",
+    "type": "Galaxy",
+    "ra": 344.221,
+    "dec": -36.5541
+  },
+  {
+    "id": "NGC7479",
+    "name": "NGC7479",
+    "type": "Galaxy",
+    "ra": 346.2361167,
+    "dec": 12.3228778
+  },
+  {
+    "id": "NGC7492",
+    "name": "NGC7492",
+    "type": "Star cluster",
+    "ra": 347.1111667,
+    "dec": -15.6114722
+  },
+  {
+    "id": "NGC7635",
+    "name": "NGC7635",
+    "type": "Nebula",
+    "ra": 350.20125,
+    "dec": 61.2016694
+  },
+  {
+    "id": "NGC7654",
+    "name": "NGC7654",
+    "type": "Star cluster",
+    "ra": 351.2,
+    "dec": 61.5933
+  },
+  {
+    "id": "NGC772",
+    "name": "NGC772",
+    "type": "Galaxy",
+    "ra": 29.8315917,
+    "dec": 19.0075389
+  },
+  {
+    "id": "NGC7788",
+    "name": "NGC7788",
+    "type": "Star cluster",
+    "ra": 359.1583,
+    "dec": 61.4005611
+  },
+  {
+    "id": "NGC7789",
+    "name": "NGC7789",
+    "type": "Star cluster",
+    "ra": 359.35,
+    "dec": 56.7083
+  },
+  {
+    "id": "NGC7814",
+    "name": "NGC7814",
+    "type": "Galaxy",
+    "ra": 0.8122792,
+    "dec": 16.1452278
+  },
+  {
+    "id": "NGC7822",
+    "name": "NGC7822",
+    "type": "Nebula",
+    "ra": 0.28575,
+    "dec": 67.4213889
+  },
+  {
+    "id": "NGC7833",
+    "name": "NGC7833",
+    "type": "Star cluster",
+    "ra": 1.62,
+    "dec": 27.64
+  },
+  {
+    "id": "NGC925",
+    "name": "NGC925",
+    "type": "Galaxy",
+    "ra": 36.8204708,
+    "dec": 33.5788806
+  },
+  {
+    "id": "NGC936",
+    "name": "NGC936",
+    "type": "Galaxy",
+    "ra": 36.9060917,
+    "dec": -1.1562806
+  },
+  {
+    "id": "NGC949",
+    "name": "NGC949",
+    "type": "Galaxy",
+    "ra": 37.7027083,
+    "dec": 37.1367944
+  },
+  {
+    "id": "PGC 29488",
+    "name": "PGC 29488",
+    "type": "Galaxy",
+    "ra": 152.12,
+    "dec": 12.30488
+  },
+  {
+    "id": "PGC 34176",
+    "name": "PGC 34176",
+    "type": "Galaxy",
+    "ra": 168.37,
+    "dec": 22.15280556
+  },
+  {
+    "id": "PK315-0.1",
+    "name": "PK315-0.1",
+    "type": "Nebula",
+    "ra": 218.3245083,
+    "dec": -60.8265611
+  },
+  {
+    "id": "PNG144.3-15.5",
+    "name": "PNG144.3-15.5",
+    "type": "Nebula",
+    "ra": 41.3486125,
+    "dec": 42.5513722
+  },
+  {
+    "id": "Palomar 2",
+    "name": "Palomar 2",
+    "type": "Star cluster",
+    "ra": 71.52,
+    "dec": 31.3815
+  },
+  {
+    "id": "Perseus Cluster",
+    "name": "Perseus Cluster",
+    "type": "Galaxy",
+    "ra": 49.84,
+    "dec": 41.51
+  },
+  {
+    "id": "Pfleiderer1",
+    "name": "Pfleiderer1",
+    "type": "Star cluster",
+    "ra": 17.0208,
+    "dec": 65.6467
+  },
+  {
+    "id": "Phoenix Dwarf",
+    "name": "Phoenix Dwarf",
+    "type": "Galaxy",
+    "ra": 27.78,
+    "dec": -44.44
+  },
+  {
+    "id": "RCW 103",
+    "name": "RCW 103",
+    "type": "Nebula",
+    "ra": 244.39,
+    "dec": -51.03
+  },
+  {
+    "id": "RCW 120",
+    "name": "RCW 120",
+    "type": "Nebula",
+    "ra": 258.1,
+    "dec": -38.47
+  },
+  {
+    "id": "RCW 86",
+    "name": "RCW 86",
+    "type": "Nebula",
+    "ra": 220.12,
+    "dec": -62.65
+  },
+  {
+    "id": "Ruprecht135",
+    "name": "Ruprecht135",
+    "type": "Star cluster",
+    "ra": 269.55,
+    "dec": -11.683
+  },
+  {
+    "id": "Ruprecht26",
+    "name": "Ruprecht26",
+    "type": "Star cluster",
+    "ra": 114.3,
+    "dec": -15.65
+  },
+  {
+    "id": "SagDIG",
+    "name": "SagDIG",
+    "type": "Galaxy",
+    "ra": 292.5,
+    "dec": -17.68
+  },
+  {
+    "id": "Sculptor Dwarf Galaxy",
+    "name": "Sculptor Dwarf Galaxy",
+    "type": "Galaxy",
+    "ra": 15.04,
+    "dec": -33.71
+  },
+  {
+    "id": "Sextans A",
+    "name": "Sextans A",
+    "type": "Galaxy",
+    "ra": 152.75,
+    "dec": -4.69
+  },
+  {
+    "id": "Sextans C",
+    "name": "Sextans C",
+    "type": "Star cluster",
+    "ra": 151.38,
+    "dec": -0.07
+  },
+  {
+    "id": "Sh2-106",
+    "name": "Sh2-106",
+    "type": "Nebula",
+    "ra": 306.86,
+    "dec": 37.37976
+  },
+  {
+    "id": "Sh2-155",
+    "name": "Sh2-155",
+    "type": "Nebula",
+    "ra": 344.475,
+    "dec": 62.5183
+  },
+  {
+    "id": "Sh2-185",
+    "name": "Sh2-185",
+    "type": "Nebula",
+    "ra": 15.0,
+    "dec": 60.98
+  },
+  {
+    "id": "Sh2-201",
+    "name": "Sh2-201",
+    "type": "Nebula",
+    "ra": 45.82,
+    "dec": 60.46455018
+  },
+  {
+    "id": "Trumpler 5",
+    "name": "Trumpler 5",
+    "type": "Star cluster",
+    "ra": 99.12,
+    "dec": 9.47
+  },
+  {
+    "id": "Tycho's SNR",
+    "name": "Tycho's SNR",
+    "type": "Nebula",
+    "ra": 6.3083,
+    "dec": 64.1443111
+  },
+  {
+    "id": "UGCA91",
+    "name": "UGCA91",
+    "type": "Star cluster",
+    "ra": 66.18375,
+    "dec": -21.1836111
+  },
+  {
+    "id": "Virgo Cluster",
+    "name": "Virgo Cluster",
+    "type": "Galaxy",
+    "ra": 186.61,
+    "dec": 12.75
+  },
+  {
+    "id": "IC 2944",
+    "name": "IC 2944",
+    "type": "Nebula",
+    "ra": 174.59893,
+    "dec": -63.37078
+  },
+  {
+    "id": "IC 2966",
+    "name": "IC 2966",
+    "type": "Nebula",
+    "ra": 177.55342,
+    "dec": -64.87194
+  },
+  {
+    "id": "NGC3247",
+    "name": "NGC3247",
+    "type": "Nebula",
+    "ra": 156.04888,
+    "dec": -57.75675
+  },
+  {
+    "id": "NGC2070",
+    "name": "NGC2070",
+    "type": "Nebula",
+    "ra": 84.6722,
+    "dec": -69.09599
+  },
+  {
+    "id": "NGC2736",
+    "name": "NGC2736",
+    "type": "Nebula",
+    "ra": 135.05971,
+    "dec": -45.95397
+  },
+  {
+    "id": "NGC3132",
+    "name": "NGC3132",
+    "type": "Nebula",
+    "ra": 151.75685,
+    "dec": -40.43668
+  },
+  {
+    "id": "NGC3199",
+    "name": "NGC3199",
+    "type": "Nebula",
+    "ra": 154.26758,
+    "dec": -57.92568
+  },
+  {
+    "id": "NGC3372",
+    "name": "NGC3372",
+    "type": "Nebula",
+    "ra": 161.20356,
+    "dec": -59.71841
+  },
+  {
+    "id": "NGC3572",
+    "name": "NGC3572",
+    "type": "Nebula",
+    "ra": 167.54702,
+    "dec": -60.13022
+  },
+  {
+    "id": "NGC3576",
+    "name": "NGC3576",
+    "type": "Nebula",
+    "ra": 168.03101,
+    "dec": -61.28586
+  },
+  {
+    "id": "NGC3603",
+    "name": "NGC3603",
+    "type": "Nebula",
+    "ra": 168.74327,
+    "dec": -61.2431
+  },
+  {
+    "id": "NGC3699",
+    "name": "NGC3699",
+    "type": "Nebula",
+    "ra": 171.99083,
+    "dec": -59.95825
+  },
+  {
+    "id": "omega centauri",
+    "name": "omega centauri",
+    "type": "Star cluster",
+    "ra": 201.689,
+    "dec": -47.47947
+  }
+]
