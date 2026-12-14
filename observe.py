@@ -33,6 +33,7 @@ ALIAS = "wormhole"
 MIN_ALTITUDE_DEG = 30
 EXPOSURE_MS = 60000
 STACK_MINUTES = 5
+TEST_WRITE_MARGIN_S = 10
 MIDTONE = 0.25
 JPEG_INTERVAL_PERCENT = 99.5
 COVERAGE_FRACTION = 0.9
@@ -170,6 +171,7 @@ def download_images(found):
 def parse_args():
     parser = argparse.ArgumentParser(description="Slew the Seestar to a target, stack it, and download the results.")
     parser.add_argument("-t", "--target", required=True, help="Object name, e.g. M31, M45, NGC 7000")
+    parser.add_argument("-n", "--name", help="Unique name for this observation (default: <target>_<datetime>)")
     modes = parser.add_mutually_exclusive_group()
     modes.add_argument("-d", "--download", action="store_true", help="Download files from a previous observation of the target")
     modes.add_argument("-i", "--image", action="store_true", help="Create JPEGs from previously downloaded FITS files of the target")
@@ -476,7 +478,37 @@ def download_previous(keyword):
         make_jpegs_for(found)
 
 
-def start_observation(name):
+def plate_solve_failed(goto):
+    if goto["state"] == "fail":
+        return True
+    return raw.get_last_solve_result().get("code", 0) != 0
+
+
+def new_images(name, existing):
+    current = select_images(available_images(name))
+    new = {folder: files - existing.get(folder, set()) for folder, files in current.items()}
+    return {folder: files for folder, files in new.items() if files}
+
+
+def has_stars(paths):
+    for path in paths:
+        frame, _ = read_frame(path)
+        if find_stars(frame.mean(axis=2)):
+            return True
+    return False
+
+
+def ask_continue_stack():
+    while True:
+        answer = input("Continue with the 5 minute stack? [yes/no]: ").strip().lower()
+        if answer in ("yes", "y"):
+            return True
+        if answer in ("no", "n"):
+            return False
+        print("Please answer 'yes' or 'no'.")
+
+
+def start_observation(name, observation):
     ra_hours, dec_deg = check_target(name)
 
     print("Stopping any running view")
@@ -489,11 +521,34 @@ def start_observation(name):
         ips=ALIAS,
     )
 
-    print("Slewing to", name)
-    result = ssp.goto_target(name, ra=ra_hours, dec=dec_deg, ips=ALIAS, timeout=300)
+    print("Slewing to", name, "as", observation)
+    result = ssp.goto_target(observation, ra=ra_hours, dec=dec_deg, ips=ALIAS, timeout=300)
     print("Goto result:", result["state"])
 
-    existing = available_images(name)
+    existing = available_images(observation)
+
+    if plate_solve_failed(result):
+        print("Plate solve failed after the goto. Running a", EXPOSURE_MS // 1000, "s test exposure")
+        ui.start_stack(ips=ALIAS)
+        time.sleep(EXPOSURE_MS / 1000 + TEST_WRITE_MARGIN_S)
+
+        test_files = new_images(observation, existing)
+        download_images(test_files)
+        test_frames = [
+            os.path.join(DOWNLOAD_ROOT, folder, filename)
+            for folder, files in test_files.items()
+            for filename in sorted(files)
+            if filename.lower().endswith((".fit", ".fits"))
+        ]
+        if not test_frames:
+            print("No test exposure file was retrieved from the telescope.")
+        if not has_stars(test_frames):
+            print("No stars found in the test exposure. The telescope may be clouded over or the enclosure may be closed.")
+            if not ask_continue_stack():
+                ui.stop_view(ips=ALIAS)
+                return
+        else:
+            print("Stars found in the test exposure")
 
     print("Starting stack")
     ui.start_stack(ips=ALIAS)
@@ -509,12 +564,7 @@ def start_observation(name):
         print("View state:", view)
 
     if view and view['Stack']['stacked_frame'] > 0:
-        current = select_images(available_images(name))
-        new = {
-            folder: files - existing.get(folder, set())
-            for folder, files in current.items()
-        }
-        to_download = {folder: files for folder, files in new.items() if files}
+        to_download = new_images(observation, existing)
         if to_download:
             download_images(to_download)
             make_jpegs_for(to_download)
@@ -533,7 +583,8 @@ def main():
     if mode == "download":
         download_previous(args.target)
     else:
-        start_observation(args.target)
+        observation = args.name or f"{args.target}_{dt.datetime.now():%Y%m%d_%H%M%S}"
+        start_observation(args.target, observation)
 
 
 if __name__ == "__main__":
